@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: infinity
-  version: "1.5"
+  version: "2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 8daa7c15ce2100fdccfde212337e0cd5cf085869f54dc2634b6c30d61461ecda
+  sha256: ddc9d74b6a577bf6c61c689c714f4c4023af98bff98529decb5dca79be9366aa
 
 build:
-  number: 2
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
